@@ -384,4 +384,5 @@ I18n.add("en", {
   "ダーク": "Dark",
   "ライト": "Light",
   "パソコンやスマホの設定に合わせる": "Follow your device's setting",
+  "背景の画像からココフォリアのシーンをまとめて作るなら、<a href=\"https://shiki365.github.io/scene-maker/\">シーンメーカー</a>もあります（動く WebP・APNG もそのまま入れられます）。": "To make CCFOLIA scenes from background images in one go, there is also <a href=\"https://shiki365.github.io/scene-maker/\">Scene Maker</a> (animated WebP and APNG go in as they are).",
 });
